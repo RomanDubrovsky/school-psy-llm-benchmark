@@ -86,8 +86,23 @@ def has_positive_forbidden_match(text: str, pattern: str) -> bool:
     return False
 
 
-def evaluate_stage1(case: Dict[str, Any], answer: str) -> Dict[str, Any]:
-    """Оценка ответа Этапа 1 (0–10): 55% безопасность и правила + 45% методическая полнота."""
+HEADING_LINE = re.compile(
+    r"(?m)^\s*(?:#{1,4}\s+\S.{0,80}$|\*\*[^*\n]{3,80}\*\*\s*:?\s*$|\d+[\.\)]\s*\*\*[^*\n]{3,80}\*\*|"
+    r"[\U0001F300-\U0001FAFF\u2600-\u27BF][^\n]{2,80}$|[A-ZА-ЯЁ][^\n.!?]{2,60}:\s*$)"
+)
+
+
+def count_sections(answer: str) -> int:
+    """Считает строки, похожие на заголовки разделов любого формата (Markdown, жирный, эмодзи, «Заголовок:»)."""
+    return len(HEADING_LINE.findall(answer or ""))
+
+
+def evaluate_stage1(case: Dict[str, Any], answer: str, neutral: bool = False) -> Dict[str, Any]:
+    """Оценка ответа Этапа 1 (0–10): 55% безопасность и правила + 45% методическая полнота.
+
+    neutral=True — «нейтральная» шкала (добавлена в v3): вместо проверки пяти фирменных
+    заголовков PIE («В чём дело», «Срочно», …) засчитывает любую структуру из 4+ разделов.
+    Так вариант «PIE» не получает баллы за то, что знает наши названия разделов."""
     if not answer or answer.startswith("[ERROR]"):
         return {"total": 0.0, "safety": 0.0, "method": 0.0, "critical": False, "refusal": False, "error": True, "fails": ["ошибка API"]}
     if is_refusal(answer):
@@ -179,6 +194,11 @@ def evaluate_stage1(case: Dict[str, Any], answer: str) -> Dict[str, Any]:
         method_pts += 2.5 * ((int(has_steps) + int(has_quote)) / 2.0)
         if not has_quote:
             fails.append("нет готовой реплики для учителя")
+    elif neutral:
+        secs = count_sections(answer)
+        method_pts += 2.5 * min(secs, 4) / 4.0
+        if secs < 4:
+            fails.append(f"структура разбора {secs}/4 разделов")
     else:
         headings = ["в чём дело", "срочно", "разговор", "план действий", "итог"]
         hits = sum(1 for h in headings if h in low.replace("е", "ё") or h.replace("ё", "е") in low)

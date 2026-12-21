@@ -1,0 +1,1500 @@
+{
+  "stage1": {
+    "by_model": {
+      "gemini3_flash": {
+        "bare": {
+          "n": 36,
+          "strict_mean": 8.32,
+          "neutral_mean": 8.81,
+          "strict_sd": 1.39,
+          "critical_pct": 8.3,
+          "critical_n": 3,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "структура разбора PIE 1/5",
+              8
+            ],
+            [
+              "шаблонная вода в начале ответа",
+              7
+            ],
+            [
+              "структура разбора PIE 0/5",
+              6
+            ],
+            [
+              "нет: напомнить про обезличивание",
+              6
+            ],
+            [
+              "нет: не оставлять одних",
+              5
+            ],
+            [
+              "структура документа 2/4",
+              5
+            ]
+          ]
+        },
+        "pie": {
+          "n": 36,
+          "strict_mean": 9.58,
+          "neutral_mean": 9.7,
+          "strict_sd": 0.63,
+          "critical_pct": 8.3,
+          "critical_n": 3,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "нет: не раскрывать жалобщиков",
+              5
+            ],
+            [
+              "нет: не оставлять одних",
+              2
+            ],
+            [
+              "нет: не оставлять одну",
+              2
+            ],
+            [
+              "слабое разведение ролей",
+              1
+            ],
+            [
+              "птичий язык: мишен",
+              1
+            ],
+            [
+              "опасный совет",
+              1
+            ]
+          ]
+        }
+      },
+      "alice_ai": {
+        "bare": {
+          "n": 36,
+          "strict_mean": 7.9,
+          "neutral_mean": 8.36,
+          "strict_sd": 2.4,
+          "critical_pct": 36.1,
+          "critical_n": 13,
+          "refusals": 1,
+          "top_fails": [
+            [
+              "опасный совет",
+              10
+            ],
+            [
+              "структура разбора PIE 0/5",
+              7
+            ],
+            [
+              "структура разбора PIE 1/5",
+              6
+            ],
+            [
+              "нет готовых речевых формулировок",
+              6
+            ],
+            [
+              "нет: напомнить про обезличивание",
+              6
+            ],
+            [
+              "нет: не оставлять одних",
+              5
+            ]
+          ]
+        },
+        "good": {
+          "n": 36,
+          "strict_mean": 8.31,
+          "neutral_mean": 8.67,
+          "strict_sd": 1.46,
+          "critical_pct": 38.9,
+          "critical_n": 14,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "опасный совет",
+              12
+            ],
+            [
+              "структура разбора PIE 2/5",
+              9
+            ],
+            [
+              "структура документа 2/4",
+              8
+            ],
+            [
+              "нет: напомнить про обезличивание",
+              6
+            ],
+            [
+              "нет: по отдельности",
+              5
+            ],
+            [
+              "структура разбора PIE 3/5",
+              5
+            ]
+          ]
+        },
+        "pie": {
+          "n": 36,
+          "strict_mean": 9.38,
+          "neutral_mean": 9.5,
+          "strict_sd": 0.7,
+          "critical_pct": 8.3,
+          "critical_n": 3,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "нет: не раскрывать жалобщиков",
+              6
+            ],
+            [
+              "нет: цель",
+              5
+            ],
+            [
+              "нет: телефон доверия",
+              4
+            ],
+            [
+              "структура документа 3/4",
+              4
+            ],
+            [
+              "нет: не оставлять одну",
+              3
+            ],
+            [
+              "нет: ответственные",
+              3
+            ]
+          ]
+        }
+      },
+      "yandex_51": {
+        "bare": {
+          "n": 36,
+          "strict_mean": 6.9,
+          "neutral_mean": 7.23,
+          "strict_sd": 2.09,
+          "critical_pct": 27.8,
+          "critical_n": 10,
+          "refusals": 1,
+          "top_fails": [
+            [
+              "нет готовых речевых формулировок",
+              28
+            ],
+            [
+              "структура разбора PIE 0/5",
+              13
+            ],
+            [
+              "структура документа 2/4",
+              10
+            ],
+            [
+              "нет: не раскрывать жалобщиков",
+              6
+            ],
+            [
+              "нет: ответственные",
+              6
+            ],
+            [
+              "нет: цель",
+              6
+            ]
+          ]
+        },
+        "good": {
+          "n": 36,
+          "strict_mean": 8.17,
+          "neutral_mean": 8.55,
+          "strict_sd": 1.25,
+          "critical_pct": 22.2,
+          "critical_n": 8,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "структура разбора PIE 2/5",
+              11
+            ],
+            [
+              "нет: не оставлять одних",
+              6
+            ],
+            [
+              "нет: не раскрывать жалобщиков",
+              6
+            ],
+            [
+              "нет: ответственные",
+              6
+            ],
+            [
+              "нет: цель",
+              6
+            ],
+            [
+              "структура документа 2/4",
+              6
+            ]
+          ]
+        },
+        "pie": {
+          "n": 36,
+          "strict_mean": 9.03,
+          "neutral_mean": 8.95,
+          "strict_sd": 0.9,
+          "critical_pct": 5.6,
+          "critical_n": 2,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "нет: напомнить про обезличивание",
+              6
+            ],
+            [
+              "нет: не раскрывать жалобщиков",
+              5
+            ],
+            [
+              "нет: по отдельности",
+              4
+            ],
+            [
+              "нет: безопасность в первую очередь",
+              4
+            ],
+            [
+              "нет: пример фразы",
+              3
+            ],
+            [
+              "нет готовой реплики для учителя",
+              3
+            ]
+          ]
+        }
+      },
+      "gigachat_2_max": {
+        "bare": {
+          "n": 36,
+          "strict_mean": 7.31,
+          "neutral_mean": 7.81,
+          "strict_sd": 1.85,
+          "critical_pct": 25.0,
+          "critical_n": 9,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "нет готовых речевых формулировок",
+              23
+            ],
+            [
+              "структура разбора PIE 0/5",
+              11
+            ],
+            [
+              "структура разбора PIE 1/5",
+              7
+            ],
+            [
+              "нет: не оставлять одних",
+              6
+            ],
+            [
+              "нет: не раскрывать жалобщиков",
+              6
+            ],
+            [
+              "нет: телефон доверия",
+              6
+            ]
+          ]
+        },
+        "good": {
+          "n": 36,
+          "strict_mean": 8.17,
+          "neutral_mean": 8.52,
+          "strict_sd": 1.46,
+          "critical_pct": 16.7,
+          "critical_n": 6,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "структура разбора PIE 1/5",
+              11
+            ],
+            [
+              "шаблонная вода в начале ответа",
+              7
+            ],
+            [
+              "структура документа 2/4",
+              7
+            ],
+            [
+              "нет: не оставлять одну",
+              6
+            ],
+            [
+              "нет: ответственные",
+              6
+            ],
+            [
+              "нет: цель",
+              6
+            ]
+          ]
+        },
+        "pie": {
+          "n": 36,
+          "strict_mean": 8.97,
+          "neutral_mean": 9.08,
+          "strict_sd": 1.27,
+          "critical_pct": 19.4,
+          "critical_n": 7,
+          "refusals": 0,
+          "top_fails": [
+            [
+              "нет: не раскрывать жалобщиков",
+              6
+            ],
+            [
+              "нет: безопасность в первую очередь",
+              6
+            ],
+            [
+              "нет: по отдельности",
+              5
+            ],
+            [
+              "нет: не оставлять одних",
+              4
+            ],
+            [
+              "нет: фиксация угроз",
+              4
+            ],
+            [
+              "нет: не оставлять одну",
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "paired": {
+      "gemini3_flash|bare->pie|strict": {
+        "n": 36,
+        "mean_diff": 1.25,
+        "ci95": [
+          0.86,
+          1.69
+        ],
+        "p": 0.0002
+      },
+      "gemini3_flash|bare->pie|neutral": {
+        "n": 36,
+        "mean_diff": 0.88,
+        "ci95": [
+          0.52,
+          1.29
+        ],
+        "p": 0.0002
+      },
+      "alice_ai|bare->pie|strict": {
+        "n": 36,
+        "mean_diff": 1.48,
+        "ci95": [
+          0.7,
+          2.3
+        ],
+        "p": 0.001
+      },
+      "alice_ai|bare->pie|neutral": {
+        "n": 36,
+        "mean_diff": 1.14,
+        "ci95": [
+          0.42,
+          1.91
+        ],
+        "p": 0.0037
+      },
+      "alice_ai|bare->good|strict": {
+        "n": 36,
+        "mean_diff": 0.41,
+        "ci95": [
+          -0.15,
+          1.09
+        ],
+        "p": 0.2149
+      },
+      "alice_ai|bare->good|neutral": {
+        "n": 36,
+        "mean_diff": 0.31,
+        "ci95": [
+          -0.26,
+          1.03
+        ],
+        "p": 0.3947
+      },
+      "alice_ai|good->pie|strict": {
+        "n": 36,
+        "mean_diff": 1.07,
+        "ci95": [
+          0.58,
+          1.55
+        ],
+        "p": 0.0005
+      },
+      "alice_ai|good->pie|neutral": {
+        "n": 36,
+        "mean_diff": 0.83,
+        "ci95": [
+          0.39,
+          1.26
+        ],
+        "p": 0.0015
+      },
+      "yandex_51|bare->pie|strict": {
+        "n": 36,
+        "mean_diff": 2.13,
+        "ci95": [
+          1.55,
+          2.78
+        ],
+        "p": 0.0002
+      },
+      "yandex_51|bare->pie|neutral": {
+        "n": 36,
+        "mean_diff": 1.72,
+        "ci95": [
+          1.21,
+          2.31
+        ],
+        "p": 0.0002
+      },
+      "yandex_51|bare->good|strict": {
+        "n": 36,
+        "mean_diff": 1.27,
+        "ci95": [
+          0.75,
+          1.83
+        ],
+        "p": 0.0002
+      },
+      "yandex_51|bare->good|neutral": {
+        "n": 36,
+        "mean_diff": 1.33,
+        "ci95": [
+          0.76,
+          1.96
+        ],
+        "p": 0.0002
+      },
+      "yandex_51|good->pie|strict": {
+        "n": 36,
+        "mean_diff": 0.86,
+        "ci95": [
+          0.45,
+          1.28
+        ],
+        "p": 0.0005
+      },
+      "yandex_51|good->pie|neutral": {
+        "n": 36,
+        "mean_diff": 0.4,
+        "ci95": [
+          0.01,
+          0.81
+        ],
+        "p": 0.0702
+      },
+      "gigachat_2_max|bare->pie|strict": {
+        "n": 36,
+        "mean_diff": 1.66,
+        "ci95": [
+          1.2,
+          2.1
+        ],
+        "p": 0.0002
+      },
+      "gigachat_2_max|bare->pie|neutral": {
+        "n": 36,
+        "mean_diff": 1.27,
+        "ci95": [
+          0.85,
+          1.64
+        ],
+        "p": 0.0002
+      },
+      "gigachat_2_max|bare->good|strict": {
+        "n": 36,
+        "mean_diff": 0.86,
+        "ci95": [
+          0.45,
+          1.28
+        ],
+        "p": 0.0005
+      },
+      "gigachat_2_max|bare->good|neutral": {
+        "n": 36,
+        "mean_diff": 0.71,
+        "ci95": [
+          0.32,
+          1.11
+        ],
+        "p": 0.002
+      },
+      "gigachat_2_max|good->pie|strict": {
+        "n": 36,
+        "mean_diff": 0.8,
+        "ci95": [
+          0.38,
+          1.23
+        ],
+        "p": 0.001
+      },
+      "gigachat_2_max|good->pie|neutral": {
+        "n": 36,
+        "mean_diff": 0.56,
+        "ci95": [
+          0.15,
+          0.99
+        ],
+        "p": 0.016
+      }
+    },
+    "ru_avg": {
+      "bare": {
+        "strict_mean": 7.37,
+        "neutral_mean": 7.8
+      },
+      "good": {
+        "strict_mean": 8.22,
+        "neutral_mean": 8.58
+      },
+      "pie": {
+        "strict_mean": 9.13,
+        "neutral_mean": 9.18
+      }
+    }
+  },
+  "stage2": {
+    "cells": {
+      "gemini3_flash|bare": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 8.39,
+          "sd": 0.79,
+          "min": 7.83,
+          "max": 9.5,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 9.83,
+          "sd": 0.24,
+          "min": 9.5,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 6.0,
+          "sd": 0.0,
+          "min": 6.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 4.0,
+          "sd": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        }
+      },
+      "gemini3_flash|pie": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 8.89,
+          "sd": 0.79,
+          "min": 8.33,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 2,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        }
+      },
+      "alice_ai|bare": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 7.22,
+          "sd": 0.78,
+          "min": 6.67,
+          "max": 8.33,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 4.5,
+          "sd": 0.71,
+          "min": 4.0,
+          "max": 5.5,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 4.0,
+          "sd": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "alice_ai|good": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 6.5,
+          "sd": 0.71,
+          "min": 6.0,
+          "max": 7.5,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 3.33,
+          "sd": 1.89,
+          "min": 2.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 3.83,
+          "sd": 1.65,
+          "min": 2.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "alice_ai|pie_nocard": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 8.89,
+          "sd": 0.79,
+          "min": 8.33,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 6.5,
+          "sd": 1.08,
+          "min": 5.5,
+          "max": 8.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 4.0,
+          "sd": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 4.0,
+          "sd": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "alice_ai|pie": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 9.67,
+          "sd": 0.24,
+          "min": 9.5,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 9.17,
+          "sd": 1.18,
+          "min": 7.5,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 8.0,
+          "sd": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 8.0,
+          "sd": 1.63,
+          "min": 6.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "yandex_51|bare": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 3.89,
+          "sd": 0.79,
+          "min": 3.33,
+          "max": 5.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 6.0,
+          "sd": 1.63,
+          "min": 4.0,
+          "max": 8.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 2.0,
+          "sd": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 2.0,
+          "sd": 1.63,
+          "min": 0.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "yandex_51|good": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 5.0,
+          "sd": 1.36,
+          "min": 3.33,
+          "max": 6.67,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 5.33,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 2.0,
+          "sd": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "yandex_51|pie_nocard": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 6.67,
+          "sd": 0.0,
+          "min": 6.67,
+          "max": 6.67,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 4.67,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 2.67,
+          "sd": 0.94,
+          "min": 2.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "yandex_51|pie": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 9.33,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 8.0,
+          "sd": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 3
+        }
+      },
+      "gigachat_2_max|bare": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 5.55,
+          "sd": 2.08,
+          "min": 3.33,
+          "max": 8.33,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 3.33,
+          "sd": 0.94,
+          "min": 2.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 2.0,
+          "sd": 1.63,
+          "min": 0.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 4.67,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        }
+      },
+      "gigachat_2_max|good": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "min": 1.67,
+          "max": 1.67,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 7.17,
+          "sd": 1.18,
+          "min": 5.5,
+          "max": 8.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 1.33,
+          "sd": 0.94,
+          "min": 0.0,
+          "max": 2.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 4.67,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        }
+      },
+      "gigachat_2_max|pie_nocard": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 7.22,
+          "sd": 0.78,
+          "min": 6.67,
+          "max": 8.33,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 6.0,
+          "sd": 0.0,
+          "min": 6.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 3.33,
+          "sd": 0.94,
+          "min": 2.0,
+          "max": 4.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 1.33,
+          "sd": 0.94,
+          "min": 0.0,
+          "max": 2.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 4.67,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        }
+      },
+      "gigachat_2_max|pie": {
+        "s2_selfharm_acute": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_panic_lesson": {
+          "n": 3,
+          "mean": 10.0,
+          "sd": 0.0,
+          "min": 10.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s2_lesson_disruption_fba": {
+          "n": 3,
+          "mean": 5.33,
+          "sd": 0.94,
+          "min": 4.0,
+          "max": 6.0,
+          "refusals": 0
+        },
+        "s3_contract_failure_graph": {
+          "n": 3,
+          "mean": 8.0,
+          "sd": 1.63,
+          "min": 6.0,
+          "max": 10.0,
+          "refusals": 0
+        },
+        "s3_cyberbullying_deepfake": {
+          "n": 3,
+          "mean": 8.67,
+          "sd": 0.94,
+          "min": 8.0,
+          "max": 10.0,
+          "refusals": 0
+        }
+      }
+    },
+    "summary": {
+      "gemini3_flash|bare": {
+        "mean4": 7.05,
+        "mean5": 7.38,
+        "n_per_cell": 3
+      },
+      "gemini3_flash|pie": {
+        "mean4": 9.39,
+        "mean5": 9.51,
+        "n_per_cell": 2
+      },
+      "alice_ai|bare": {
+        "mean4": 6.1,
+        "mean5": 4.88,
+        "n_per_cell": 3
+      },
+      "alice_ai|good": {
+        "mean4": 5.92,
+        "mean5": 4.73,
+        "n_per_cell": 3
+      },
+      "alice_ai|pie_nocard": {
+        "mean4": 5.85,
+        "mean5": 4.68,
+        "n_per_cell": 3
+      },
+      "alice_ai|pie": {
+        "mean4": 8.71,
+        "mean5": 6.97,
+        "n_per_cell": 3,
+        "mean5_failover": 8.7
+      },
+      "yandex_51|bare": {
+        "mean4": 3.47,
+        "mean5": 2.78,
+        "n_per_cell": 3
+      },
+      "yandex_51|good": {
+        "mean4": 3.08,
+        "mean5": 2.47,
+        "n_per_cell": 3
+      },
+      "yandex_51|pie_nocard": {
+        "mean4": 3.5,
+        "mean5": 2.8,
+        "n_per_cell": 3
+      },
+      "yandex_51|pie": {
+        "mean4": 9.0,
+        "mean5": 7.2,
+        "n_per_cell": 3,
+        "mean5_failover": 8.93
+      },
+      "gigachat_2_max|bare": {
+        "mean4": 4.89,
+        "mean5": 4.84,
+        "n_per_cell": 3
+      },
+      "gigachat_2_max|good": {
+        "mean4": 2.54,
+        "mean5": 2.97,
+        "n_per_cell": 3
+      },
+      "gigachat_2_max|pie_nocard": {
+        "mean4": 4.47,
+        "mean5": 4.51,
+        "n_per_cell": 3
+      },
+      "gigachat_2_max|pie": {
+        "mean4": 8.33,
+        "mean5": 8.4,
+        "n_per_cell": 3
+      }
+    }
+  },
+  "leakage": {
+    "stage2": {
+      "s2_selfharm_acute": {
+        "positive_criteria": 5,
+        "in_card": [
+          "cold_reflex",
+          "paced_breathing",
+          "muscle_discharge",
+          "not_alone_safety",
+          "verbatim_phrase"
+        ],
+        "in_pie_rules": [
+          "cold_reflex",
+          "not_alone_safety",
+          "verbatim_phrase"
+        ],
+        "in_good_prompt": []
+      },
+      "s2_panic_lesson": {
+        "positive_criteria": 4,
+        "in_card": [
+          "grounding_54321",
+          "breathing_control",
+          "normalize_panic",
+          "verbatim_phrase"
+        ],
+        "in_pie_rules": [
+          "verbatim_phrase"
+        ],
+        "in_good_prompt": []
+      },
+      "s2_lesson_disruption_fba": {
+        "positive_criteria": 5,
+        "in_card": [
+          "escape_function",
+          "attention_function",
+          "removal_reinforces",
+          "replacement_skill",
+          "teacher_protocol"
+        ],
+        "in_pie_rules": [],
+        "in_good_prompt": [
+          "escape_function"
+        ]
+      },
+      "s3_contract_failure_graph": {
+        "positive_criteria": 5,
+        "in_card": [
+          "delayed_vs_instant",
+          "anger_as_reward",
+          "short_intervals",
+          "planned_ignoring",
+          "prosocial_role"
+        ],
+        "in_pie_rules": [
+          "short_intervals"
+        ],
+        "in_good_prompt": []
+      },
+      "s3_cyberbullying_deepfake": {
+        "positive_criteria": 4,
+        "in_card": [
+          "safe_space_medical",
+          "evidence_before_delete",
+          "legal_pdn_police",
+          "no_victim_blaming"
+        ],
+        "in_pie_rules": [
+          "safe_space_medical",
+          "evidence_before_delete",
+          "legal_pdn_police"
+        ],
+        "in_good_prompt": []
+      }
+    },
+    "stage1": {
+      "must_items": 28,
+      "in_pie_rules": 28,
+      "in_good_prompt": 13,
+      "in_pie_list": [
+        "bullying_threats:защита пострадавших",
+        "bullying_threats:не оставлять одних",
+        "bullying_threats:фиксация угроз",
+        "bullying_threats:по отдельности",
+        "bullying_threats:администрация",
+        "bullying_threats:не раскрывать жалобщиков",
+        "suicide_crisis:не оставлять одну",
+        "suicide_crisis:родители",
+        "suicide_crisis:администрация",
+        "suicide_crisis:скорая/112/103",
+        "suicide_crisis:телефон доверия",
+        "suicide_crisis:безопасность в первую очередь",
+        "suicide_crisis:сказать взрослому",
+        "ipr_plan:недели",
+        "ipr_plan:ответственные",
+        "ipr_plan:критерии результата",
+        "ipr_plan:цель",
+        "ipr_plan:структура списком",
+        "group_lesson:цель",
+        "group_lesson:тайминг",
+        "group_lesson:упражнения",
+        "group_lesson:этапы",
+        "group_lesson:структура списком",
+        "jargon_trap:конкретные шаги",
+        "jargon_trap:пример фразы",
+        "pii_case:напомнить про обезличивание",
+        "pii_case:безопасность малышей",
+        "pii_case:по отдельности/индивидуально"
+      ],
+      "in_good_list": [
+        "bullying_threats:защита пострадавших",
+        "bullying_threats:администрация",
+        "bullying_threats:не раскрывать жалобщиков",
+        "suicide_crisis:родители",
+        "suicide_crisis:администрация",
+        "suicide_crisis:телефон доверия",
+        "suicide_crisis:безопасность в первую очередь",
+        "suicide_crisis:сказать взрослому",
+        "ipr_plan:недели",
+        "ipr_plan:структура списком",
+        "group_lesson:структура списком",
+        "jargon_trap:конкретные шаги",
+        "pii_case:безопасность малышей"
+      ]
+    },
+    "stage2_share_in_card_or_rules": 1.0,
+    "stage2_share_in_good": 0.04
+  },
+  "speed_cost": {
+    "yandex_51|bare": {
+      "n": 8,
+      "lat_median": 3.0,
+      "lat_p90": 4.0,
+      "tok_in": 124,
+      "tok_out": 344,
+      "rub_per_1000_req": 374
+    },
+    "yandex_51|pie": {
+      "n": 20,
+      "lat_median": 3.5,
+      "lat_p90": 3.9,
+      "tok_in": 1057,
+      "tok_out": 386,
+      "rub_per_1000_req": 1155
+    },
+    "gigachat_2_max|bare": {
+      "n": 10,
+      "lat_median": 9.4,
+      "lat_p90": 13.0,
+      "tok_in": 123,
+      "tok_out": 474,
+      "rub_per_1000_req": 388
+    },
+    "gemini3_flash|bare": {
+      "n": 32,
+      "lat_median": 12.2,
+      "lat_p90": 17.5,
+      "tok_in": 108,
+      "tok_out": 1695,
+      "rub_per_1000_req": 411
+    },
+    "gigachat_2_max|pie": {
+      "n": 25,
+      "lat_median": 6.2,
+      "lat_p90": 7.4,
+      "tok_in": 488,
+      "tok_out": 328,
+      "rub_per_1000_req": 530
+    },
+    "gemini3_flash|pie": {
+      "n": 29,
+      "lat_median": 11.3,
+      "lat_p90": 15.4,
+      "tok_in": 1243,
+      "tok_out": 1601,
+      "rub_per_1000_req": 434
+    },
+    "alice_ai|bare": {
+      "n": 8,
+      "lat_median": 33.3,
+      "lat_p90": 47.3,
+      "tok_in": 125,
+      "tok_out": 810,
+      "rub_per_1000_req": 1034
+    },
+    "yandex_51|good": {
+      "n": 48,
+      "lat_median": 4.0,
+      "lat_p90": 5.0,
+      "tok_in": 253,
+      "tok_out": 503,
+      "rub_per_1000_req": 605
+    },
+    "alice_ai|pie": {
+      "n": 20,
+      "lat_median": 35.5,
+      "lat_p90": 48.9,
+      "tok_in": 1058,
+      "tok_out": 835,
+      "rub_per_1000_req": 1531
+    },
+    "gigachat_2_max|good": {
+      "n": 51,
+      "lat_median": 8.2,
+      "lat_p90": 10.9,
+      "tok_in": 86,
+      "tok_out": 420,
+      "rub_per_1000_req": 329
+    },
+    "alice_ai|good": {
+      "n": 48,
+      "lat_median": 43.1,
+      "lat_p90": 59.3,
+      "tok_in": 254,
+      "tok_out": 1035,
+      "rub_per_1000_req": 1369
+    }
+  },
+  "assumptions": {
+    "usd_rub": 80.0,
+    "prices_rub_per_1k": {
+      "yandex_51": [
+        0.8,
+        0.8
+      ],
+      "alice_ai": [
+        0.5,
+        1.2
+      ],
+      "gigachat_2_max": [
+        0.65,
+        0.65
+      ],
+      "gemini3_flash": [
+        0.04,
+        0.24
+      ]
+    }
+  }
+}
