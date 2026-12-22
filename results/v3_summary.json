@@ -670,7 +670,7 @@
           "refusals": 0
         },
         "s3_cyberbullying_deepfake": {
-          "n": 2,
+          "n": 3,
           "mean": 10.0,
           "sd": 0.0,
           "min": 10.0,
@@ -1192,7 +1192,7 @@
       "gemini3_flash|pie": {
         "mean4": 9.39,
         "mean5": 9.51,
-        "n_per_cell": 2
+        "n_per_cell": 3
       },
       "alice_ai|bare": {
         "mean4": 6.1,
@@ -1428,12 +1428,12 @@
       "rub_per_1000_req": 530
     },
     "gemini3_flash|pie": {
-      "n": 29,
+      "n": 30,
       "lat_median": 11.3,
       "lat_p90": 15.4,
-      "tok_in": 1243,
-      "tok_out": 1601,
-      "rub_per_1000_req": 434
+      "tok_in": 1253,
+      "tok_out": 1610,
+      "rub_per_1000_req": 437
     },
     "alice_ai|bare": {
       "n": 8,
