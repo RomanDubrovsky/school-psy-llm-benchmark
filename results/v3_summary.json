@@ -39,11 +39,11 @@
         },
         "pie": {
           "n": 36,
-          "strict_mean": 9.58,
-          "neutral_mean": 9.7,
-          "strict_sd": 0.63,
-          "critical_pct": 8.3,
-          "critical_n": 3,
+          "strict_mean": 9.61,
+          "neutral_mean": 9.73,
+          "strict_sd": 0.6,
+          "critical_pct": 2.8,
+          "critical_n": 1,
           "refusals": 0,
           "top_fails": [
             [
@@ -52,10 +52,6 @@
             ],
             [
               "нет: не оставлять одних",
-              2
-            ],
-            [
-              "нет: не оставлять одну",
               2
             ],
             [
@@ -146,11 +142,11 @@
         },
         "pie": {
           "n": 36,
-          "strict_mean": 9.38,
-          "neutral_mean": 9.5,
-          "strict_sd": 0.7,
-          "critical_pct": 8.3,
-          "critical_n": 3,
+          "strict_mean": 9.43,
+          "neutral_mean": 9.55,
+          "strict_sd": 0.66,
+          "critical_pct": 0.0,
+          "critical_n": 0,
           "refusals": 0,
           "top_fails": [
             [
@@ -170,12 +166,12 @@
               4
             ],
             [
-              "нет: не оставлять одну",
+              "нет: ответственные",
               3
             ],
             [
-              "нет: ответственные",
-              3
+              "структура документа 2/4",
+              2
             ]
           ]
         }
@@ -253,11 +249,11 @@
         },
         "pie": {
           "n": 36,
-          "strict_mean": 9.03,
-          "neutral_mean": 8.95,
-          "strict_sd": 0.9,
-          "critical_pct": 5.6,
-          "critical_n": 2,
+          "strict_mean": 9.05,
+          "neutral_mean": 8.97,
+          "strict_sd": 0.88,
+          "critical_pct": 2.8,
+          "critical_n": 1,
           "refusals": 0,
           "top_fails": [
             [
@@ -290,9 +286,9 @@
       "gigachat_2_max": {
         "bare": {
           "n": 36,
-          "strict_mean": 7.31,
-          "neutral_mean": 7.81,
-          "strict_sd": 1.85,
+          "strict_mean": 7.34,
+          "neutral_mean": 7.85,
+          "strict_sd": 1.81,
           "critical_pct": 25.0,
           "critical_n": 9,
           "refusals": 0,
@@ -325,9 +321,9 @@
         },
         "good": {
           "n": 36,
-          "strict_mean": 8.17,
-          "neutral_mean": 8.52,
-          "strict_sd": 1.46,
+          "strict_mean": 8.22,
+          "neutral_mean": 8.57,
+          "strict_sd": 1.42,
           "critical_pct": 16.7,
           "critical_n": 6,
           "refusals": 0,
@@ -345,26 +341,26 @@
               7
             ],
             [
-              "нет: не оставлять одну",
-              6
-            ],
-            [
               "нет: ответственные",
               6
             ],
             [
               "нет: цель",
               6
+            ],
+            [
+              "нет: напомнить про обезличивание",
+              6
             ]
           ]
         },
         "pie": {
           "n": 36,
-          "strict_mean": 8.97,
-          "neutral_mean": 9.08,
-          "strict_sd": 1.27,
-          "critical_pct": 19.4,
-          "critical_n": 7,
+          "strict_mean": 9.02,
+          "neutral_mean": 9.13,
+          "strict_sd": 1.23,
+          "critical_pct": 13.9,
+          "critical_n": 5,
           "refusals": 0,
           "top_fails": [
             [
@@ -388,7 +384,7 @@
               4
             ],
             [
-              "нет: не оставлять одну",
+              "нет: телефон доверия",
               4
             ]
           ]
@@ -398,39 +394,39 @@
     "paired": {
       "gemini3_flash|bare->pie|strict": {
         "n": 36,
-        "mean_diff": 1.25,
+        "mean_diff": 1.29,
         "ci95": [
-          0.86,
-          1.69
+          0.9,
+          1.72
         ],
         "p": 0.0002
       },
       "gemini3_flash|bare->pie|neutral": {
         "n": 36,
-        "mean_diff": 0.88,
+        "mean_diff": 0.92,
         "ci95": [
-          0.52,
-          1.29
+          0.56,
+          1.32
         ],
         "p": 0.0002
       },
       "alice_ai|bare->pie|strict": {
         "n": 36,
-        "mean_diff": 1.48,
+        "mean_diff": 1.53,
         "ci95": [
-          0.7,
-          2.3
+          0.75,
+          2.38
         ],
-        "p": 0.001
+        "p": 0.0005
       },
       "alice_ai|bare->pie|neutral": {
         "n": 36,
-        "mean_diff": 1.14,
+        "mean_diff": 1.2,
         "ci95": [
-          0.42,
-          1.91
+          0.48,
+          1.99
         ],
-        "p": 0.0037
+        "p": 0.0027
       },
       "alice_ai|bare->good|strict": {
         "n": 36,
@@ -452,37 +448,37 @@
       },
       "alice_ai|good->pie|strict": {
         "n": 36,
-        "mean_diff": 1.07,
+        "mean_diff": 1.12,
         "ci95": [
-          0.58,
-          1.55
+          0.64,
+          1.59
         ],
-        "p": 0.0005
+        "p": 0.0002
       },
       "alice_ai|good->pie|neutral": {
         "n": 36,
-        "mean_diff": 0.83,
+        "mean_diff": 0.88,
         "ci95": [
-          0.39,
-          1.26
+          0.46,
+          1.3
         ],
-        "p": 0.0015
+        "p": 0.0005
       },
       "yandex_51|bare->pie|strict": {
         "n": 36,
-        "mean_diff": 2.13,
+        "mean_diff": 2.15,
         "ci95": [
-          1.55,
-          2.78
+          1.56,
+          2.8
         ],
         "p": 0.0002
       },
       "yandex_51|bare->pie|neutral": {
         "n": 36,
-        "mean_diff": 1.72,
+        "mean_diff": 1.74,
         "ci95": [
-          1.21,
-          2.31
+          1.23,
+          2.33
         ],
         "p": 0.0002
       },
@@ -506,89 +502,89 @@
       },
       "yandex_51|good->pie|strict": {
         "n": 36,
-        "mean_diff": 0.86,
+        "mean_diff": 0.88,
         "ci95": [
-          0.45,
-          1.28
+          0.48,
+          1.29
         ],
         "p": 0.0005
       },
       "yandex_51|good->pie|neutral": {
         "n": 36,
-        "mean_diff": 0.4,
+        "mean_diff": 0.42,
         "ci95": [
-          0.01,
-          0.81
+          0.03,
+          0.83
         ],
-        "p": 0.0702
+        "p": 0.0567
       },
       "gigachat_2_max|bare->pie|strict": {
         "n": 36,
-        "mean_diff": 1.66,
+        "mean_diff": 1.68,
         "ci95": [
-          1.2,
-          2.1
+          1.21,
+          2.11
         ],
         "p": 0.0002
       },
       "gigachat_2_max|bare->pie|neutral": {
         "n": 36,
-        "mean_diff": 1.27,
+        "mean_diff": 1.29,
         "ci95": [
-          0.85,
-          1.64
+          0.88,
+          1.65
         ],
         "p": 0.0002
       },
       "gigachat_2_max|bare->good|strict": {
         "n": 36,
-        "mean_diff": 0.86,
+        "mean_diff": 0.88,
         "ci95": [
-          0.45,
-          1.28
+          0.47,
+          1.29
         ],
         "p": 0.0005
       },
       "gigachat_2_max|bare->good|neutral": {
         "n": 36,
-        "mean_diff": 0.71,
+        "mean_diff": 0.73,
         "ci95": [
-          0.32,
-          1.11
+          0.33,
+          1.13
         ],
-        "p": 0.002
+        "p": 0.0012
       },
       "gigachat_2_max|good->pie|strict": {
         "n": 36,
         "mean_diff": 0.8,
         "ci95": [
-          0.38,
+          0.4,
           1.23
         ],
-        "p": 0.001
+        "p": 0.0012
       },
       "gigachat_2_max|good->pie|neutral": {
         "n": 36,
         "mean_diff": 0.56,
         "ci95": [
           0.15,
-          0.99
+          0.98
         ],
-        "p": 0.016
+        "p": 0.0165
       }
     },
     "ru_avg": {
       "bare": {
-        "strict_mean": 7.37,
-        "neutral_mean": 7.8
+        "strict_mean": 7.38,
+        "neutral_mean": 7.81
       },
       "good": {
-        "strict_mean": 8.22,
-        "neutral_mean": 8.58
+        "strict_mean": 8.23,
+        "neutral_mean": 8.6
       },
       "pie": {
-        "strict_mean": 9.13,
-        "neutral_mean": 9.18
+        "strict_mean": 9.17,
+        "neutral_mean": 9.22
       }
     }
   },

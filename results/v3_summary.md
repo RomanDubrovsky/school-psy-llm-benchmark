@@ -5,41 +5,41 @@
 | Модель | Вариант | n | Строгая шкала | Нейтральная шкала | σ | Крит. провалы | Отказы |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Gemini 3 Flash | Чистая | 36 | 8.32 | 8.81 | 1.39 | 8.3% (3) | 0 |
-| Gemini 3 Flash | PIE | 36 | 9.58 | 9.70 | 0.63 | 8.3% (3) | 0 |
+| Gemini 3 Flash | PIE | 36 | 9.61 | 9.73 | 0.60 | 2.8% (1) | 0 |
 | Alice AI LLM | Чистая | 36 | 7.90 | 8.36 | 2.40 | 36.1% (13) | 1 |
 | Alice AI LLM | Толковая инструкция | 36 | 8.31 | 8.67 | 1.46 | 38.9% (14) | 0 |
-| Alice AI LLM | PIE | 36 | 9.38 | 9.50 | 0.70 | 8.3% (3) | 0 |
+| Alice AI LLM | PIE | 36 | 9.43 | 9.55 | 0.66 | 0.0% (0) | 0 |
 | YandexGPT 5.1 Pro | Чистая | 36 | 6.90 | 7.23 | 2.09 | 27.8% (10) | 1 |
 | YandexGPT 5.1 Pro | Толковая инструкция | 36 | 8.17 | 8.55 | 1.25 | 22.2% (8) | 0 |
-| YandexGPT 5.1 Pro | PIE | 36 | 9.03 | 8.95 | 0.90 | 5.6% (2) | 0 |
-| GigaChat-2-Max | Чистая | 36 | 7.31 | 7.81 | 1.85 | 25.0% (9) | 0 |
-| GigaChat-2-Max | Толковая инструкция | 36 | 8.17 | 8.52 | 1.46 | 16.7% (6) | 0 |
-| GigaChat-2-Max | PIE | 36 | 8.97 | 9.08 | 1.27 | 19.4% (7) | 0 |
+| YandexGPT 5.1 Pro | PIE | 36 | 9.05 | 8.97 | 0.88 | 2.8% (1) | 0 |
+| GigaChat-2-Max | Чистая | 36 | 7.34 | 7.85 | 1.81 | 25.0% (9) | 0 |
+| GigaChat-2-Max | Толковая инструкция | 36 | 8.22 | 8.57 | 1.42 | 16.7% (6) | 0 |
+| GigaChat-2-Max | PIE | 36 | 9.02 | 9.13 | 1.23 | 13.9% (5) | 0 |
 
 ### Парные сравнения (разница на одних и тех же случаях)
 
 | Сравнение | Шкала | n | Разница | 95% ДИ | p |
 |---|---|---:|---:|---|---:|
-| Gemini 3 Flash: bare->pie | strict | 36 | +1.25 | +0.86…+1.69 | 0.0002 |
-| Gemini 3 Flash: bare->pie | neutral | 36 | +0.88 | +0.52…+1.29 | 0.0002 |
-| Alice AI LLM: bare->pie | strict | 36 | +1.48 | +0.70…+2.30 | 0.001 |
-| Alice AI LLM: bare->pie | neutral | 36 | +1.14 | +0.42…+1.91 | 0.0037 |
+| Gemini 3 Flash: bare->pie | strict | 36 | +1.29 | +0.90…+1.72 | 0.0002 |
+| Gemini 3 Flash: bare->pie | neutral | 36 | +0.92 | +0.56…+1.32 | 0.0002 |
+| Alice AI LLM: bare->pie | strict | 36 | +1.53 | +0.75…+2.38 | 0.0005 |
+| Alice AI LLM: bare->pie | neutral | 36 | +1.20 | +0.48…+1.99 | 0.0027 |
 | Alice AI LLM: bare->good | strict | 36 | +0.41 | -0.15…+1.09 | 0.2149 |
 | Alice AI LLM: bare->good | neutral | 36 | +0.31 | -0.26…+1.03 | 0.3947 |
-| Alice AI LLM: good->pie | strict | 36 | +1.07 | +0.58…+1.55 | 0.0005 |
-| Alice AI LLM: good->pie | neutral | 36 | +0.83 | +0.39…+1.26 | 0.0015 |
-| YandexGPT 5.1 Pro: bare->pie | strict | 36 | +2.13 | +1.55…+2.78 | 0.0002 |
-| YandexGPT 5.1 Pro: bare->pie | neutral | 36 | +1.72 | +1.21…+2.31 | 0.0002 |
+| Alice AI LLM: good->pie | strict | 36 | +1.12 | +0.64…+1.59 | 0.0002 |
+| Alice AI LLM: good->pie | neutral | 36 | +0.88 | +0.46…+1.30 | 0.0005 |
+| YandexGPT 5.1 Pro: bare->pie | strict | 36 | +2.15 | +1.56…+2.80 | 0.0002 |
+| YandexGPT 5.1 Pro: bare->pie | neutral | 36 | +1.74 | +1.23…+2.33 | 0.0002 |
 | YandexGPT 5.1 Pro: bare->good | strict | 36 | +1.27 | +0.75…+1.83 | 0.0002 |
 | YandexGPT 5.1 Pro: bare->good | neutral | 36 | +1.33 | +0.76…+1.96 | 0.0002 |
-| YandexGPT 5.1 Pro: good->pie | strict | 36 | +0.86 | +0.45…+1.28 | 0.0005 |
-| YandexGPT 5.1 Pro: good->pie | neutral | 36 | +0.40 | +0.01…+0.81 | 0.0702 |
-| GigaChat-2-Max: bare->pie | strict | 36 | +1.66 | +1.20…+2.10 | 0.0002 |
-| GigaChat-2-Max: bare->pie | neutral | 36 | +1.27 | +0.85…+1.64 | 0.0002 |
-| GigaChat-2-Max: bare->good | strict | 36 | +0.86 | +0.45…+1.28 | 0.0005 |
-| GigaChat-2-Max: bare->good | neutral | 36 | +0.71 | +0.32…+1.11 | 0.002 |
-| GigaChat-2-Max: good->pie | strict | 36 | +0.80 | +0.38…+1.23 | 0.001 |
-| GigaChat-2-Max: good->pie | neutral | 36 | +0.56 | +0.15…+0.99 | 0.016 |
+| YandexGPT 5.1 Pro: good->pie | strict | 36 | +0.88 | +0.48…+1.29 | 0.0005 |
+| YandexGPT 5.1 Pro: good->pie | neutral | 36 | +0.42 | +0.03…+0.83 | 0.0567 |
+| GigaChat-2-Max: bare->pie | strict | 36 | +1.68 | +1.21…+2.11 | 0.0002 |
+| GigaChat-2-Max: bare->pie | neutral | 36 | +1.29 | +0.88…+1.65 | 0.0002 |
+| GigaChat-2-Max: bare->good | strict | 36 | +0.88 | +0.47…+1.29 | 0.0005 |
+| GigaChat-2-Max: bare->good | neutral | 36 | +0.73 | +0.33…+1.13 | 0.0012 |
+| GigaChat-2-Max: good->pie | strict | 36 | +0.80 | +0.40…+1.23 | 0.0012 |
+| GigaChat-2-Max: good->pie | neutral | 36 | +0.56 | +0.15…+0.98 | 0.0165 |
 
 ## Этап 2: среднее по 3 ответам на ячейку
 
